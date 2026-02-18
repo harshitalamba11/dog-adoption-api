@@ -1,49 +1,49 @@
-🐶 Dog Adoption API
+<h1 align="center">🐶 Dog Adoption API</h1>
 
-A RESTful API built with Node.js and Express to manage dog adoption listings.
-Provides structured data including breed, age, temperament traits, and availability status.
+<p align="center">
+A RESTful API built with <strong>Node.js</strong> and <strong>Express</strong> to manage dog adoption listings.
+</p>
 
-🌐 Live API:
-👉 https://dog-adoption-api.vercel.app
+<p align="center">
+🌐 <strong>Live API:</strong>  
+<a href="https://dog-adoption-api.vercel.app">dog-adoption-api.vercel.app</a>
+</p>
 
-🚀 Features
+---
 
-📋 Get all dogs
+## 🚀 Features
 
-🔍 Fetch dog details by ID
+- 📋 Get all dogs
+- 🔍 Fetch dog details by ID
+- 🐕 Filter dogs by availability
+- 🧠 Structured temperament traits
+- 🌍 Deployed on Vercel
 
-🐕 Filter dogs by availability
+---
 
-🧠 Structured temperament traits
+## 🛠️ Tech Stack
 
-🌍 Deployed on Vercel
+- **Node.js**
+- **Express.js**
+- **REST API Architecture**
+- **Vercel (Deployment)**
 
-🛠️ Tech Stack
+---
 
-Node.js
+## 📂 API Endpoints
 
-Express.js
+### 📌 Get All Dogs
 
-REST API Architecture
-
-Vercel (Deployment)
-
-📂 API Endpoints
-📌 Get All Dogs
+```http
 GET /
-
-
-Response
-
 {
   "dogs": [ ... ]
 }
-
 📌 Get Dog by ID
 GET /dogs/:id
 
 
-Example:
+### Example
 
 GET /dogs/1
 
@@ -70,16 +70,12 @@ dog-adoption-api/
 
 🎯 Purpose
 
-This project demonstrates:
+- This project demonstrates:
 
-Building REST APIs with Express
+- Building REST APIs with Express
 
-Structuring JSON data
+- Structuring JSON data
 
-Implementing filtering and routing
+- Implementing filtering and routing
 
-Deploying backend applications to production
-
-👩‍💻 Author
-
-Harshita
+- Deploying backend applications to production
